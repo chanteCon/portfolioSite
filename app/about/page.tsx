@@ -17,7 +17,7 @@ export default function About() {
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                     <h1 className="text-3xl sm:text-4xl">About me</h1>
                     <a
-                        href="/chantelleConlonScoullarResume_1026.pdf"
+                        href="/chantelleConlonScoullarResume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="group inline-flex w-[110px] items-center justify-center gap-1 rounded-md border border-primary bg-background px-4 py-2 text-sm font-medium text-primary transition-transform hover:scale-105 hover:bg-primary hover:text-white"

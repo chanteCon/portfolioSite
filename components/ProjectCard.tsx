@@ -4,6 +4,7 @@ type ProjectCardProps = {
     title: string;
     description: string;
     label: string;
+    statusColour?: string;
     technologies: string[];
     href: string;
     featured?: boolean;
@@ -15,6 +16,7 @@ export default function ProjectCard({
     title,
     description,
     label,
+    statusColour,
     technologies,
     href,
     featured,
@@ -32,7 +34,9 @@ export default function ProjectCard({
                     </div>
                 </div>
                 <div className="flex gap-2">
-                    <p className="mt-1 text-xs text-muted-foreground">{label}</p>
+                    <p className={`mt-1 text-xs ${statusColour || 'text-muted-foreground'}`}>
+                        {label}
+                    </p>
                     <span className="text-muted-foreground transition-transform group-hover:translate-x-2">
                         -&gt;
                     </span>

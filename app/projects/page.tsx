@@ -1,5 +1,6 @@
 import NightCareCard from '@/components/NightCareCard';
 import PlaylistCard from '@/components/PlaylistsCard';
+import VinylAppCard from '@/components/VinylAppCard';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function Projects() {
 
                 <div className="flex flex-col gap-5">
                     <PlaylistCard />
+                    <VinylAppCard />
                     <NightCareCard />
                 </div>
             </main>
